@@ -11,6 +11,7 @@ void main() {
   gameLoop(tabuleiro);
 }
 
+
 void gameLoop(List<List<String>> tabuleiro) {
   String jogadorAtual = 'X';
 
