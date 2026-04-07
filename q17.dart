@@ -17,6 +17,7 @@ void main() {
   print('Soma do vetor 3: ${vetor3.reduce((a, b) => a + b)}');
 }
 
+
 void criarVetor(List<List<int>> vetores) {
   int vetorAtual = vetores.length;
 
