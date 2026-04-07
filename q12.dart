@@ -8,6 +8,7 @@ void main() {
   print('Número invertido: $numeroInvertido');
 }
 
+
 String loopNumero(String? prompt) {
   stdout.write(prompt ?? 'Digite um número inteiro: ');
   String? numStr = stdin.readLineSync();
