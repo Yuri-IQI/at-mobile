@@ -15,7 +15,6 @@ void main() {
   limparTerminal();
   loopBusca(bois);
 }
-
 void loopBusca(List<Boi> bois) {
   print('-------------------------------');
   print('Busca por peso dos bois');
