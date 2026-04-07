@@ -23,6 +23,7 @@ void main() {
   gameLoop(palavras.map((p) => toNormalized(p.toLowerCase()).split('')).toList(), segredo, segredoOriginal, adivinhado, letrasUsadas, curErros, maxErros);
 }
 
+
 void gameLoop(List<List<String>> palavras, String segredo, String segredoOriginal, List<String> adivinhado, List<String> letrasUsadas, int curErros, int maxErros) {
   while (true) {
     print('\nPalavra: ${adivinhado.map((c) => c.toUpperCase()).join(' ')}');
